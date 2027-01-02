@@ -43,10 +43,6 @@ https://streamer.st/embed/nfl/2027-01-03/den-ne
 https://streamer.st/embed/nfl/2027-01-04/hou-gb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/514cf8272ec290889a5ce6fd299fb9c8-thumbnail.jpg" group-title="Australian Football",Fox Footy
 https://streamer.st/embed/247-fox-footy
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/268e6f536327b4e614ae56d331fc6b76-thumbnail.jpg" group-title="Basketball",Illawarra Hawks vs. Cairns Taipans
-https://streamer.st/embed/nbl/2027-01-02/hwk-cns
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/42d7a36ab190da9b6fb854fb7c8050ff-thumbnail.jpg" group-title="Basketball",Adelaide 36ers vs. South East Melbourne Phoenix
-https://streamer.st/embed/nbl/2027-01-02/adl-pnx
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/31012e8301578d00b580f4ddb5a22ae9-thumbnail.jpg" group-title="Basketball",Arizona Wildcats at Iowa State Cyclones
 https://streamer.st/embed/cbb/2027-01-02/ariz-isu
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/97620a31793a0e5f5177a5d4c8b6f50f-thumbnail.jpg" group-title="Basketball",Texas Tech Red Raiders at Cincinnati Bearcats
@@ -133,12 +129,6 @@ https://streamer.st/embed/247-fox-cricket
 https://streamer.st/embed/darts/2027-01-02/world-championships-semifinals
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/dc9cc6790faa637e3154fab50f74fa8f-thumbnail.jpg" group-title="Darts",2026/27 World Championships | Final
 https://streamer.st/embed/darts/2027-01-03/world-championships-final
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/f62b7161830d98d41494ac067340663d-thumbnail.jpg" group-title="Football",Cagliari vs. Genoa
-https://streamer.st/embed/seriea/2027-01-02/cag-gen
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/ca4677b2222c00984458d7ee87890149-thumbnail.jpg" group-title="Football",Brighton & Hove Albion vs. Manchester United
-https://streamer.st/embed/pl/2027-01-02/bha-mun
-#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/e9047637e27a301daf55592ba7c5fe63-thumbnail.jpg" group-title="Football",Rayo Vallecano vs. Atlético Madrid
-https://streamer.st/embed/laliga/2027-01-02/ray-atm
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4e386ec055a6446d5ff1dc729bb7eb9a-thumbnail.jpg" group-title="Football",Fiorentina vs. Lazio
 https://streamer.st/embed/seriea/2027-01-02/fio-laz
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/0706baeabc560adf11cc063fb9732771-thumbnail.jpg" group-title="Football",Torino vs. Venezia
@@ -153,6 +143,8 @@ https://streamer.st/embed/pl/2027-01-02/liv-cov
 https://streamer.st/embed/pl/2027-01-02/nfo-ful
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/32ee216112f2d0cab410a4b6e5c7e2f8-thumbnail.jpg" group-title="Football",Sunderland vs. Hull City
 https://streamer.st/embed/pl/2027-01-02/sun-hul
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/38fc920f1e8474d74ae5314c519943ae-thumbnail.jpg" group-title="Football",Goal Rush
+https://streamer.st/embed/goal-rush-34602
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/022619d6fed35dc827c108bb6055d470-thumbnail.jpg" group-title="Football",Levante vs. Valencia
 https://streamer.st/embed/laliga/2027-01-02/lev-val
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7c85b017d4414783207ae721b90e0eb7-thumbnail.jpg" group-title="Football",Brest vs. Marseille
@@ -211,10 +203,18 @@ https://streamer.st/embed/laliga/2027-01-03/cel-dep
 https://streamer.st/embed/laliga/2027-01-04/bet-ala
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4a70bb8cf331b8ab0299fd836b56e2ed-thumbnail.jpg" group-title="Ice Hockey",NHL Network
 https://streamer.st/embed/nhl-network-29780
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/403aa82cd91a012903a7795cdb964119-thumbnail.jpg" group-title="Ice Hockey",Germany vs. Norway
+https://streamer.st/embed/iihf-world-juniors/2027-01-02/ger-nor
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b803932cfcc408072af5072f1daffb66-thumbnail.jpg" group-title="Ice Hockey",Montreal Canadiens vs. Florida Panthers
 https://streamer.st/embed/nhl/2027-01-02/mtl-fla
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/a4c377f5c9d5d06262338413a6d8a6f8-thumbnail.jpg" group-title="Ice Hockey",Finland vs. Switzerland
+https://streamer.st/embed/iihf-world-juniors/2027-01-02/fin-sui
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/9d832f7f3104a85f81c9759e42b87d4d-thumbnail.jpg" group-title="Ice Hockey",Edmonton Oilers vs. Detroit Red Wings
 https://streamer.st/embed/nhl/2027-01-02/edm-det
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/cb5878c35a0eb4398d762e83e0987894-thumbnail.jpg" group-title="Ice Hockey",Czechia vs. Sweden
+https://streamer.st/embed/iihf-world-juniors/2027-01-02/cze-swe
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/6bc414dca19e034679ae0a3e8b2d5788-thumbnail.jpg" group-title="Ice Hockey",United States vs. Latvia
+https://streamer.st/embed/iihf-world-juniors/2027-01-02/usa-lat
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/4e9ee37933b54509dbd710753d9003be-thumbnail.jpg" group-title="Ice Hockey",Buffalo Sabres vs. Tampa Bay Lightning
 https://streamer.st/embed/nhl/2027-01-02/buf-tb
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/7a701bd0168fbc81fbdbd8083f8431fd-thumbnail.jpg" group-title="Ice Hockey",Ottawa Senators vs. Washington Capitals
@@ -231,6 +231,8 @@ https://streamer.st/embed/nhl/2027-01-02/cgy-wpg
 https://streamer.st/embed/nhl/2027-01-02/tor-sj
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/96ed73502c60d27e54d2939d7d8ab253-thumbnail.jpg" group-title="Ice Hockey",Chicago Blackhawks vs. Dallas Stars
 https://streamer.st/embed/nhl/2027-01-02/chi-dal
+#EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/87f2c84fa6c1eeabf512cfee78f79d07-thumbnail.jpg" group-title="Ice Hockey",Canada vs. Slovakia
+https://streamer.st/embed/iihf-world-juniors/2027-01-02/can-svk
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/1dad946b5d5a66cfba2138dfd72eecfc-thumbnail.jpg" group-title="Ice Hockey",New Jersey Devils vs. Los Angeles Kings
 https://streamer.st/embed/nhl/2027-01-02/nj-la
 #EXTINF:-1 tvg-logo="https://static.ppvservices.st/assets/thumb/b7a225c3d14fb0a3665e2f4913f6a36d-thumbnail.jpg" group-title="Ice Hockey",Vancouver Canucks vs. Utah Mammoth
